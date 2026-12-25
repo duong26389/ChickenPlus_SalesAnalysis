@@ -156,7 +156,6 @@ ChickenPlus\_Analysis.sql answers 10 questions with Oracle SQL, using window fun
 |Q9|Discounts and platform fees per app|filtered aggregation|
 |Q10|Profit margin per channel by month|derived ratio|
 
-```
 
 ## How to open
 
